@@ -1,4 +1,4 @@
-# Welcome to the Postnational-Solutions wiki
+# Welcome to the Postnational-Solutions project under [Humanitarian Agpl License](http://namzezam.wikidot.com/humanitarian-agpl-license) 
 ## In 1 line:
 * Equality in small group with beneficial movement between such groups, while using Crypto identity and encryption only for group of participants.
 ## Postnational why?
