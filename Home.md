@@ -6,4 +6,5 @@
 ## Which Solutions? 
 * Distribution, when the periodical voting for provider define its budget ([liquid union](http://liquid-unions.wikidot.com/));
 * Ownership, when shareholding is equal, moderated and trade-able  ([ComComIzed](https://comcomized.github.io/Postnational-Solutions/#term-and-conditions));
-* Rewording by equally redistributed crypto communal coin which is constantly devaluated until zero ([Rcoin](https://github.com/comcomized/RCoin)).
+* Rewording by equally redistributed crypto communal coin which is constantly devaluated until zero ([Rcoin](https://github.com/comcomized/RCoin));
+* [cryptoid](https://comcomist.github.io/privateq).
